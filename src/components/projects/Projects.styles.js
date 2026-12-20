@@ -1,4 +1,5 @@
 import styled, { css } from 'styled-components';
+import { sectionRule } from '../util/sectionRule';
 import { motion } from 'framer-motion';
 
 export const ProjectsContainer = styled.div`
@@ -151,6 +152,7 @@ export const SkillsDiv = styled.div`
 `;
 
 export const Header = styled.div`
+  ${sectionRule}
   grid-area: header;
   display: flex;
   justify-content: center;

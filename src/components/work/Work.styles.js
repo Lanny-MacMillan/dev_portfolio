@@ -1,4 +1,5 @@
 import styled from 'styled-components';
+import { sectionRule } from '../util/sectionRule';
 import { gameDev } from '../assets/constants.js';
 
 export const ExperienceContainer = styled.div`
@@ -61,6 +62,7 @@ export const Container = styled.div`
 `;
 
 export const Header = styled.div`
+  ${sectionRule}
   grid-area: header;
   display: flex;
   justify-content: center;
