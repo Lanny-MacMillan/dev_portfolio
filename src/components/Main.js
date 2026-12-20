@@ -44,12 +44,11 @@ function Main() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;
     }
-    // the header is fixed, so stop just below it
-    const headerHeight = headerRef.current ? headerRef.current.offsetHeight : 0;
+    // stop at the section's own top edge: the fixed header is see-through, so
+    // stopping above it would show the previous section behind the header.
+    // Each section's top padding keeps its title clear of the header
     const top =
-      pageRef[ref].current.getBoundingClientRect().top +
-      window.scrollY -
-      headerHeight;
+      pageRef[ref].current.getBoundingClientRect().top + window.scrollY;
     const lastSection = ref === pageRef.length - 1;
     const bottom = document.documentElement.scrollHeight - window.innerHeight;
     window.scrollTo({ top: lastSection ? bottom : top, behavior: 'smooth' });

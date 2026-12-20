@@ -10,6 +10,9 @@ import {
   terminalQuest,
   theAdventure,
   sseNotifications,
+  glitchkins,
+  agentIsland,
+  chartMyData,
 } from '../assets/constants';
 
 import {
@@ -22,14 +25,17 @@ import {
 // Cards in display order, left to right, top to bottom. span is the number of
 // the three grid columns a card covers; type picks the card/image variant.
 const cards = [
+  { project: theNodeForge, span: 3, splash: '165px' },
   { project: sseNotifications, span: 1, splash: '175px' },
   { project: nextHoliday, span: 2, splash: '125px' },
   { project: thryvInc, span: 2, splash: '65px' },
   { project: theQuickStop, span: 1, splash: '220px' },
   { project: terminalQuest, span: 1, splash: '145px' },
-  { project: theNodeForge, span: 2, splash: '165px' },
-  { project: theAdventure, span: 2, splash: '148px' },
+  { project: chartMyData, span: 2 },
+  { project: glitchkins, span: 2 },
+  { project: agentIsland, span: 1 },
   { project: macsArcade, span: 1, splash: '195px' },
+  { project: theAdventure, span: 2, splash: '148px' },
 ];
 
 const Projects = ({ projects, largeScreen }) => {

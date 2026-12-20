@@ -1,4 +1,5 @@
 import styled from 'styled-components';
+import { sectionRule } from '../util/sectionRule';
 import { motion } from 'framer-motion';
 
 export const TestimonialsContainer = styled.section`
@@ -17,7 +18,11 @@ export const TestimonialsContainer = styled.section`
 `;
 
 export const Heading = styled.h2`
-  margin: 0 0 8px;
+  ${sectionRule}
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 8px;
   font-size: 2.2em;
   font-weight: 800;
   text-align: center;
