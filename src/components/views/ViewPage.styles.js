@@ -27,7 +27,9 @@ export const Container = styled.div`
 export const InnerContainer = styled.div`
   display: flex;
   flex-direction: column;
-  height: 98vh;
+  /* grows past the screen when a long description needs the room */
+  min-height: 98vh;
+  padding-bottom: 2em;
   margin: 0 6em 0 6em;
   letter-spacing: 1px;
   font-weight: 800;
@@ -191,7 +193,8 @@ export const LowerDiv = styled.div`
   display: flex;
   flex-direction: row;
   margin: 2em 0 0 0;
-  height: 15vh;
+  /* a fixed height let long descriptions spill up over the images */
+  min-height: 15vh;
   width: 100%;
   align-items: center;
   @media only screen and (min-width: 320px) and (max-width: 1000px) {
@@ -214,6 +217,33 @@ export const BlueSpan = styled.span`
 
 export const WhiteSpan = styled.span`
   color: #ffffff;
+`;
+
+export const PackageList = styled.ul`
+  list-style: none;
+  margin: 1.2em 0 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9em 2.5em;
+  font-size: 0.85em;
+  @media only screen and (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+`;
+
+export const PackageItem = styled.li`
+  display: flex;
+  flex-direction: column;
+  gap: 0.2em;
+  padding-left: 1em;
+  border-left: 2px solid #4fecec;
+`;
+
+export const PackageInfo = styled.span`
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.4;
 `;
 
 export const LeftDiv = styled.div`

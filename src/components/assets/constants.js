@@ -58,6 +58,21 @@ import aiToolboxHero from './img/aiToolboxHero.png';
 import aiToolboxPanelTop from './img/aiToolboxPanelTop.png';
 import aiToolboxPanelBottom from './img/aiToolboxPanelBottom.png';
 
+import glitchkinsCover from './img/glitchkinsCover.png';
+import glitchkinsHero from './img/glitchkinsHero.png';
+import glitchkinsPanelTop from './img/glitchkinsPanelTop.png';
+import glitchkinsPanelBottom from './img/glitchkinsPanelBottom.png';
+
+import agentIslandCover from './img/agentIslandCover.png';
+import agentIslandHero from './img/agentIslandHero.png';
+import agentIslandPanelTop from './img/agentIslandPanelTop.png';
+import agentIslandPanelBottom from './img/agentIslandPanelBottom.png';
+
+import chartMyDataCover from './img/chartMyDataCover.png';
+import chartMyDataHero from './img/chartMyDataHero.png';
+import chartMyDataPanelTop from './img/chartMyDataPanelTop.png';
+import chartMyDataPanelBottom from './img/chartMyDataPanelBottom.png';
+
 import {
   UnityIcon,
   CSharpIcon,
@@ -68,7 +83,7 @@ import {
   ExpressIcon,
   // PostregSQLIcon,
   NodeJSIcon,
-  // PythonIcon,
+  PythonIcon,
   // DjangoIcon,
   NextJSIcon,
 } from './icons';
@@ -111,12 +126,12 @@ export const theAdventure = {
   gameplayImage: theAdventurePanelTop,
   gameplayImageTwo: theAdventurePanelBottom,
   description:
-    'A sidescrolling RPG platformer. Can you discover whats destroying the land, unite with the magi and bring a stop to it?',
+    'A 2D action platformer RPG. Two dudes in way over their heads have to find out what is destroying Discordia, unite the Magi and stop it.',
   mobileDescription:
-    'This side scrolling adventure platformer was created using the unity Engine and C#.',
+    'A 2D action platformer RPG built in Unity and C# by Two Dudes Games.',
 
   fullDescription:
-    'This game was created using the unity Engine and C#. In this game we tackle a more robust inventory system, player levels, talent tree, crafting and equipment. In this side scrolling RPG you will face against an evil unseen in thousands of years, you will have to discover whats destroying the land, unite with the magi and bring a stop to it',
+    'A 2D action platformer RPG by Two Dudes Games, built in Unity 6 and C# with the URP 2D renderer and a pixel perfect camera. Something unseen for thousands of years is waking up, and the land of Discordia is going grey. Two dudes who are in way over their heads have to find out what is destroying it, unite the scattered Magi and stop it. It pairs tight, precise platforming and a connected world of zones that open up as you gain new abilities with an RPG layer of weapons, gear, levels and a talent tree',
   link: null, // private repo
   liveLink: null,
   devTypeOneofTwo: 'Game',
@@ -344,21 +359,23 @@ export const crappyBird = {
 //   ],
 // };
 
-export const twoDudesNightmare = {
-  nameText: '2D Nightmare',
-  nameTextExpanded: 'Survive the night. Fight what waits inside.',
+export const franksRevenge = {
+  nameText: 'Franks Revenge',
+  nameTextExpanded: 'They should have stayed in the car.',
   colorSplash: gameDev,
   image: nightmareCover,
   heroImage: nightmareHero,
   imagePosition: 'center 10%',
   gameplayImage: nightmarePanelTop,
   gameplayImageTwo: nightmarePanelBottom,
-  description: 'A sidescrolling platformer created in Unity ',
-  mobileDescription: 'This game was created using the unity Engine and C#.',
+  description:
+    'A short retro horror platformer. Two dudes stranded at a haunted property, armed with nothing but salt.',
+  mobileDescription:
+    'A short retro horror platformer built in Unity and C# by Two Dudes Games.',
 
   fullDescription:
-    'This game was created using the unity Engine and C#. In this game we find Two Dudes who come across a remote cabin in the woods. With the only bridge down, and no where to go, these two dudes must find another way out of the woods and back to safety. But theres more in these woods than just trees. Survive the evil and escape the woods',
-  link: 'https://github.com/Lanny-MacMillan/Unity_Game_Two_Dudes',
+    'A short retro horror platformer by Two Dudes Games, built in Unity 6 and C# for Windows and macOS. Two dudes on a road trip find the bridge out of town gone at midnight, leaving them stranded at an old house with a cross on the roof and a treehouse leaking green smoke. Pick your dude and work through the haunted property one locked door at a time: a house, a woodshed, dead woods and the treehouse. Salt is your only weapon against ghosts, bats and worse, with riddles and puzzles in every room, platforming up through the trees, more than one ending and no save points, so you beat it in one run',
+  link: 'https://github.com/Lanny-MacMillan/Franks-Revenge',
   liveLink: null,
   devTypeOneofTwo: 'Game',
   devTypeTwoofTwo: 'Development',
@@ -417,34 +434,79 @@ export const theNodeForge = {
   colorSplash: softwareDev,
   image: theNodeForgeCover,
   heroImage: theNodeForgeHero,
-  imagePosition: 'center 10%',
+  // a banner for the full-width card; narrow screens keep the title on the left
+  imagePosition: 'left center',
   gameplayImage: theNodeForgePanelTop,
   gameplayImageTwo: theNodeForgePanelBottom,
   description:
-    'Five open-source npm packages published under The Node Forge, from an API rate limiter and JWT utilities to an image-resizing CLI, a web scraper and a URL validator.',
+    'Twelve open-source npm packages published under The Node Forge, from rate limiting, JWTs and webhook verification to health checks, graceful shutdown, retries and log redaction.',
   mobileDescription:
-    'Five open-source TypeScript npm packages for everyday Node.js work.',
+    'Twelve open-source TypeScript npm packages for everyday Node.js work.',
   fullDescription:
-    'I founded The Node Forge, a GitHub organization where a small group of developers builds lightweight, open-source npm packages in TypeScript. I own the org and publish and maintain five of its packages: api-rate-limit, an in-memory API rate limiter with Express support; jwt-utils, JWT generation and verification with middleware for Node frameworks; image-resizer-cli, a command-line tool for batch image resizing, conversion and compression; simple-web-scraper, a Puppeteer and Cheerio scraper with JSON and CSV export; and url-validator, which checks URL structure and whether a URL is live. Each package has its own documentation site and CI',
+    'I founded The Node Forge, a GitHub organization where a small group of developers builds lightweight, open-source npm packages in TypeScript. I own the org and publish and maintain twelve of its packages, each with its own documentation site and CI',
   link: 'https://github.com/The-Node-Forge',
   liveLink: 'https://www.npmjs.com/search?q=%40the-node-forge',
+  // Listed on the project page, each with a link to its repo
   packages: [
     {
       name: 'api-rate-limit',
       url: 'https://github.com/The-Node-Forge/api-rate-limit',
+      info: 'In-memory API rate limiter with Express support.',
     },
-    { name: 'jwt-utils', url: 'https://github.com/The-Node-Forge/jwt-utils' },
+    {
+      name: 'jwt-utils',
+      url: 'https://github.com/The-Node-Forge/jwt-utils',
+      info: 'JWT generation and verification, with middleware for Express, Fastify, Koa, Hapi, NestJS and Next.js.',
+    },
     {
       name: 'image-resizer-cli',
       url: 'https://github.com/The-Node-Forge/image-resizer-cli',
+      info: 'Command-line tool for batch image resizing, conversion and compression.',
     },
     {
       name: 'simple-web-scraper',
       url: 'https://github.com/The-Node-Forge/simple-web-scraper',
+      info: 'Puppeteer and Cheerio scraper with JSON and CSV export.',
     },
     {
       name: 'url-validator',
       url: 'https://github.com/The-Node-Forge/url-validator',
+      info: 'Checks URL structure, and optionally whether a URL is live.',
+    },
+    {
+      name: 'env-guard',
+      url: 'https://github.com/The-Node-Forge/env-guard',
+      info: 'Validates environment variables against a typed schema at startup and reports every problem at once.',
+    },
+    {
+      name: 'health-check',
+      url: 'https://github.com/The-Node-Forge/health-check',
+      info: 'Health, liveness and readiness endpoints with timeouts and caching.',
+    },
+    {
+      name: 'graceful-shutdown',
+      url: 'https://github.com/The-Node-Forge/graceful-shutdown',
+      info: 'Drains in-flight requests and runs ordered cleanup hooks before a server exits.',
+    },
+    {
+      name: 'resilient-fetch',
+      url: 'https://github.com/The-Node-Forge/resilient-fetch',
+      info: 'Drop-in fetch with retries, backoff, timeouts and a per-host circuit breaker.',
+    },
+    {
+      name: 'webhook-verify',
+      url: 'https://github.com/The-Node-Forge/webhook-verify',
+      info: 'Verifies webhook signatures from Stripe, GitHub, Slack, Shopify, Twilio, Discord and more.',
+    },
+    {
+      name: 'redact',
+      url: 'https://github.com/The-Node-Forge/redact',
+      info: 'Deep-redacts secrets and personal data before they reach your logs.',
+    },
+    {
+      name: 'chat',
+      url: 'https://github.com/The-Node-Forge/chat',
+      info: 'WebSocket chat server, headless client and a restyleable web component.',
     },
   ],
   devTypeOneofTwo: 'Software',
@@ -569,6 +631,91 @@ export const terminalQuest = {
   iconsLarge: [<JavascriptIcon width={40} height={40} />],
 };
 
+export const glitchkins = {
+  nameText: 'Glitchkins',
+  nameTextExpanded: 'Scan any barcode. Catch the monster inside.',
+  colorSplash: gameDev,
+  image: glitchkinsCover,
+  // keeps the title in view when the wide card crops this image
+  imagePosition: 'center top',
+  heroImage: glitchkinsHero,
+  gameplayImage: glitchkinsPanelTop,
+  gameplayImageTwo: glitchkinsPanelBottom,
+  description:
+    'A collectible monster game: point your phone at any barcode and a creature glitches out of the bars. 240 monsters, accounts, cloud sync and ranked play.',
+  mobileDescription:
+    'Scan any barcode and a monster glitches out of it. 240 monsters to collect.',
+  fullDescription:
+    'A collectible monster game inspired by the barcode-scanning toys of the 2000s. Point your phone at any barcode and a creature glitches out of the bars. The scan never looks the product up: the digits are only a number, and a fixed function turns it into a monster or into nothing, so the same code always gives the same creature with no network. There are 240 scannable monsters in 33 series plus 3 forged mythics, with three factions, levels, items, training and a ranked ladder with seasons, along with daily challenges, raids and wars. Built with React, TypeScript and Vite, with Supabase for accounts, cloud sync and server-checked finds, and hosted on Cloudflare. The game is live and playable, but it is still in active development, so features and the Glitchkins themselves may change as it evolves',
+  link: null, // private repo
+  liveLink: 'https://glitchkins.lannymacmillan.workers.dev',
+  devTypeOneofTwo: 'Game',
+  devTypeTwoofTwo: 'Development',
+  status: 'Live',
+  icons: [
+    <ReactIconColor width={30} height={30} />,
+    <TypescriptIcon width={30} height={30} />,
+  ],
+  iconsLarge: [
+    <ReactIconColor width={40} height={40} />,
+    <TypescriptIcon width={40} height={40} />,
+  ],
+};
+
+export const agentIsland = {
+  nameText: 'Agent Island',
+  nameTextExpanded: 'A pixel worker for every AI agent you run.',
+  colorSplash: softwareDev,
+  image: agentIslandCover,
+  heroImage: agentIslandHero,
+  gameplayImage: agentIslandPanelTop,
+  gameplayImageTwo: agentIslandPanelBottom,
+  description:
+    'A tiny pixel office docked to the bottom of your screen, with one worker for every AI coding agent you have running.',
+  mobileDescription:
+    'A pixel office on your desktop with one worker for every AI agent you run.',
+  fullDescription:
+    'A desktop app built with Electron and Node.js that puts a tiny pixel office along the bottom of your screen with one worker for every AI coding agent you have running. Agents report what they are doing through Claude Code hooks: one that is thinking sits at a desk, one writing files walks to the copier, one reading goes to the library, one running commands stands at the server rack and one searching the web goes to the whiteboard. A finished agent relaxes on the couch, and one that needs you turns to face you with a ! and sends a notification. Connecting adds six hooks to the Claude Code settings after backing them up, and disconnecting removes exactly what it added. The island is click-through, comes with more than a dozen scenes, and has experimental support for Codex and Gemini CLI. It runs on macOS and Windows; the Windows build is newer and still experimental, and a Linux build is in testing',
+  link: 'https://github.com/Lanny-MacMillan/agent-island',
+  liveLink: null, // add the itch.io page once it is published
+  devTypeOneofTwo: 'Software',
+  devTypeTwoofTwo: 'Development',
+  status: 'Live',
+  icons: [
+    <JavascriptIcon width={30} height={30} />,
+    <NodeJSIcon width={30} height={30} />,
+  ],
+  iconsLarge: [
+    <JavascriptIcon width={40} height={40} />,
+    <NodeJSIcon width={40} height={40} />,
+  ],
+};
+
+export const chartMyData = {
+  nameText: 'Chart My Data',
+  nameTextExpanded: 'Drop in a table. Get the right charts.',
+  colorSplash: dataDev,
+  image: chartMyDataCover,
+  // keeps the title in view when the wide card crops this image
+  imagePosition: 'center top',
+  heroImage: chartMyDataHero,
+  gameplayImage: chartMyDataPanelTop,
+  gameplayImageTwo: chartMyDataPanelBottom,
+  description:
+    'A Python web app that reads a messy spreadsheet, works out what each column is and suggests the right charts, with the code behind every one.',
+  mobileDescription:
+    'Drop in a messy table and get suggested charts, with the Python code for each.',
+  fullDescription:
+    'A Python web app built with pandas, Plotly and Streamlit that turns a messy file into the right charts. It reads CSV, TSV, Excel, Parquet or JSON, works out the delimiter and encoding, turns text like $1,234.50, 12% and 1.2k into numbers, parses dates and fixes blank or duplicate headers, then lists every fix it made. It profiles each column as a date, number, category, country, coordinate, ID or free text, and about a dozen hand-written, tested rules turn that profile into ranked chart suggestions, each with a one-line reason. Every chart has a Code button with the pandas and Plotly that drew it, recorded as the app prepared the data, and a test runs that code for every suggestion to check it draws exactly the same data. Its NYC taxi sample comes from my pipeline-dashboard project, a set of daily Python pipelines that clean and check 93 million raw trips in DuckDB. No backend, no database and no AI service',
+  link: 'https://github.com/Lanny-MacMillan/data-visualizer',
+  liveLink: 'https://chart-my-data.streamlit.app',
+  devTypeOneofTwo: 'Data',
+  devTypeTwoofTwo: 'Engineering',
+  status: 'Live',
+  icons: [<PythonIcon width={30} height={30} />],
+  iconsLarge: [<PythonIcon width={40} height={40} />],
+};
+
 // Launched projects that no longer get a card on the main page; they are
 // listed on the Other Projects page instead
-export const otherProjects = [aiToolbox, tetris, twoDudesNightmare, crappyBird];
+export const otherProjects = [aiToolbox, tetris, franksRevenge, crappyBird];

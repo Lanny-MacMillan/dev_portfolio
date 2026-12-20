@@ -14,7 +14,7 @@ function App() {
         <Route path="/TheAdventure" element={<ViewPage />} />
         <Route path="/Thryv" element={<ViewPage />} />
         <Route path="/CrappyBird" element={<ViewPage />} />
-        <Route path="/2dNightmare" element={<ViewPage />} />
+        <Route path="/FranksRevenge" element={<ViewPage />} />
         <Route path="/TetrisReact" element={<ViewPage />} />
         {/* <Route path="/GeometryDash" element={<ViewPage />} /> */}
         <Route path="/TheNodeForge" element={<ViewPage />} />
@@ -22,6 +22,9 @@ function App() {
         <Route path="/SSENotifications" element={<ViewPage />} />
         <Route path="/MacsClassicArcade" element={<ViewPage />} />
         <Route path="/TerminalQuest" element={<ViewPage />} />
+        <Route path="/Glitchkins" element={<ViewPage />} />
+        <Route path="/AgentIsland" element={<ViewPage />} />
+        <Route path="/ChartMyData" element={<ViewPage />} />
         <Route path="/OtherProjects" element={<OtherProjects />} />
         <Route path="*" element={<Main />} />
       </Routes>

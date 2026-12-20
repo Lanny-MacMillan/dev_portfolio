@@ -1,4 +1,5 @@
 import styled from 'styled-components';
+import { sectionRule } from '../util/sectionRule';
 
 export const SkillsContainer = styled.div`
   display: grid;
@@ -25,6 +26,7 @@ export const SkillsContainer = styled.div`
 `;
 
 export const Header = styled.div`
+  ${sectionRule}
   grid-area: header;
   display: flex;
   justify-content: center;

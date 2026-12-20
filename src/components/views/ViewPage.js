@@ -1,5 +1,5 @@
-import React from 'react';
-import { useLocation } from 'react-router-dom';
+import React, { useLayoutEffect } from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import ShowCursor from '../assets/Tools/ShowCursor';
 import {
@@ -15,6 +15,9 @@ import {
   LinkAction,
   LinkArrow,
   DescriptionLink,
+  PackageList,
+  PackageItem,
+  PackageInfo,
   StatusText,
   LowerDiv,
   LeftDiv,
@@ -25,29 +28,39 @@ import {
   SubHeader,
 } from './ViewPage.styles';
 import Main from '../Main';
+import { BackLink } from '../projects/OtherProjects.styles';
 
-const renderDescription = (text, packages) => {
-  if (!packages?.length) return text;
-  const pattern = new RegExp(`(${packages.map(({ name }) => name).join('|')})`, 'g');
-  return text.split(pattern).map((part, i) => {
-    const pkg = packages.find(({ name }) => name === part);
-    return pkg ? (
-      <DescriptionLink
-        key={i}
-        href={pkg.url}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        {part}
-      </DescriptionLink>
-    ) : (
-      part
-    );
-  });
-};
+// A project with packages lists each one, linked to its repo, under its description
+const renderPackages = (packages) =>
+  packages?.length ? (
+    <PackageList>
+      {packages.map(({ name, url, info }) => (
+        <PackageItem key={name}>
+          <DescriptionLink href={url} target="_blank" rel="noopener noreferrer">
+            {name}
+          </DescriptionLink>
+          {info && <PackageInfo>{info}</PackageInfo>}
+        </PackageItem>
+      ))}
+    </PackageList>
+  ) : null;
 
 const ViewPage = () => {
   const location = useLocation();
+  const navigate = useNavigate();
+
+  // Same as Other Projects: return to the page this one was opened from, or to
+  // the home page when it was opened directly
+  const goBack = () =>
+    window.history.state && window.history.state.idx > 0
+      ? navigate(-1)
+      : navigate('/');
+
+  // open each project at the top of its page, not at the scroll position of
+  // the grid it was clicked from
+  useLayoutEffect(() => {
+    if (location.state !== null) window.scrollTo(0, 0);
+  }, [location.pathname, location.state]);
 
   if (location.state === null) {
     return <Main />;
@@ -112,6 +125,12 @@ const ViewPage = () => {
       <ShowCursor />
       <AnimatePresence>
         <InnerContainer>
+          <BackLink
+            onClick={goBack}
+            style={{ alignSelf: 'flex-start', marginTop: '1.5em' }}
+          >
+            &lt;_Back
+          </BackLink>
           <motion.div
             style={{ marginTop: '1em' }}
             initial={{ y: -20, opacity: 0 }}
@@ -157,7 +176,8 @@ const ViewPage = () => {
                 exit={{ y: 20, opacity: 0 }}
                 transition={{ ease: 'easeInOut', duration: 1, delay: 3 }}
               >
-                {renderDescription(fullDescription, packages)} <BlueSpan>.</BlueSpan>
+                {fullDescription} <BlueSpan>.</BlueSpan>
+                {renderPackages(packages)}
               </motion.div>
             </LeftDiv>
             <RightDiv>
