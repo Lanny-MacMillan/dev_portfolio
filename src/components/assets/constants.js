@@ -567,9 +567,11 @@ export const sseNotifications = {
   mobileDescription:
     'A Server-Sent Events microservice that powers real-time notifications.',
   fullDescription:
-    'A production-ready Server-Sent Events (SSE) microservice that powers real-time notifications for Next Holiday. AWS Amplify’s serverless environment cannot hold persistent connections, so this service runs independently on AWS EC2 under PM2 process management. Built with Node.js, TypeScript, Express and Prisma, it keeps persistent SSE connections open to every connected client and stores notification history in the database. The link below opens the service’s live uptime status page',
+    'A production-ready Server-Sent Events (SSE) microservice that powers real-time notifications for Next Holiday. AWS Amplify’s serverless environment cannot hold persistent connections, so this service runs independently on AWS EC2 under PM2 process management. Built with Node.js, TypeScript, Express and Prisma, it keeps persistent SSE connections open to every connected client and stores notification history in the database',
   link: 'https://github.com/Lanny-MacMillan/sse-notifications',
-  liveLink: 'https://stats.uptimerobot.com/0oI7RkPCwj/804370224',
+  // the service is down for now; restore the status page link when it is back:
+  // 'https://stats.uptimerobot.com/0oI7RkPCwj/804370224'
+  liveLink: null,
   devTypeOneofTwo: 'Software',
   devTypeTwoofTwo: 'Development',
   status: 'Live',
