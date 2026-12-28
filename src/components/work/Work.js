@@ -52,7 +52,7 @@ const Work = ({ work, largeScreen }) => {
               <Title>Thryv Inc.</Title>
               <Role>
                 <JobTitle>Product Web Developer II</JobTitle>
-                <Smalltext>Dec 2024 - current</Smalltext>
+                <Smalltext>Dec 2024 - Nov 2026</Smalltext>
                 <Bullets collapsed={!largeScreen}>
                   <li>
                     Shipped features for a customer-facing product across React and
